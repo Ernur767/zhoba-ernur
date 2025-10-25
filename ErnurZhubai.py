@@ -1,7 +1,7 @@
 # 1)Егер терминалмен жобаны коскыңыз келсе онда бірінші осы жолды(путь к папке) байланыс жасап алыңыз:
 # cd "C:\Users\user\Desktop\Ернур\project ernur"
 # 2) Одан кейін папкаға жол ашылғанан кейін пайтон кодын қосылу
-# python ErnurZHubai.py
+# python ErnurZhubai.py
 #Маңыздысы:
 # Жобаны косу ұшін бізде сол жобага қатысты модельдер --> c:\Users\user\Desktop\Ернур\project ernur\models осы папка болуы керек онын ішінде ең маңыздысы
 # ол license_plate_detector.pt мен және yolov8n.pt
@@ -56,3 +56,4 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
+
